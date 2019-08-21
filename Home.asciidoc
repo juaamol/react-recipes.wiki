@@ -1,6 +1,48 @@
 
 = React recipes
 
+This is a sample project that uses react to make a website that allows the user searching recipes from a REST API
+
 == Desktop view
 
-== Mobile view
+:rr-img: assets/images/react-recipes
+
+The first picture show a landing page.
+
+image::{rr-img}/react-recipes-main-page.png[Main page, link=assets/images/react-recipes/react-recipes-main-page.png]
+
+At the bottom there is a footer.
+
+image::{rr-img}/react-recipes-main-page-footer.png[Main page footer, link=assets/images/react-recipes/react-recipes-main-page-footer.png]
+
+If the user clicks on _Search_ in the navigation bar, he/she gets redirected to a search page. In this page, it is possible to introduce a query (name of a dish).
+
+image::{rr-img}/react-recipes-search-page-empty.png[Search page empty, link=assets/images/react-recipes/react-recipes-search-page-empty.png]
+
+While a query is checked, a spinner is displayed.
+
+image::{rr-img}/react-recipes-search-page-loading.png[Search page loading, link=assets/images/react-recipes/react-recipes-search-page-loading.png]
+
+Then all the dishes that match the search string.
+
+image::{rr-img}/react-recipes-search-page-content.png[Search page content, link=assets/images/react-recipes/react-recipes-search-page-content.png]
+
+and get multiple dishes that matches it
+image::{rr-img}/react-recipes-details-page.png[Details, link=assets/images/react-recipes/react-recipes-details-page.png]
+
+== Mobile
+
+:rrm-img: assets/images/react-recipes-mobile
+
+image::{rrm-img}/react-recipes-main-page.png[Main page, link=assets/images/react-recipes/react-recipes-main-page.png]
+
+image::{rrm-img}/react-recipes-main-page-footer.png[Main page footer, link=assets/images/react-recipes/react-recipes-main-page-footer.png]
+
+
+image::{rrm-img}/react-recipes-search-page-empty.png[Search page empty, link=assets/images/react-recipes/react-recipes-search-page-empty.png]
+
+image::{rrm-img}/react-recipes-search-page-loading.png[Search page loading, link=assets/images/react-recipes/react-recipes-search-page-loading.png]
+
+image::{rrm-img}/react-recipes-search-page-content.png[Search page content, link=assets/images/react-recipes/react-recipes-search-page-content.png]
+
+image::{rrm-img}/react-recipes-details-page.png[Details, link=assets/images/react-recipes/react-recipes-details-page.png]

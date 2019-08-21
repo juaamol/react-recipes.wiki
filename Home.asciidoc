@@ -1,13 +1,15 @@
 
 = React recipes
 
-This is a sample project that uses react to make a website that allows the user searching recipes from a REST API
+This is a sample project that uses react to make a website that allows the user searching recipes from a REST API.
+
+Live demo [here](https://juaamol.github.io/react-recipes).
 
 == Desktop view
 
 :rr-img: assets/images/react-recipes
 
-The first picture show a landing page.
+The first picture shows a landing page.
 
 image::{rr-img}/react-recipes-main-page.png[Main page, link=assets/images/react-recipes/react-recipes-main-page.png]
 
@@ -23,26 +25,36 @@ While a query is checked, a spinner is displayed.
 
 image::{rr-img}/react-recipes-search-page-loading.png[Search page loading, link=assets/images/react-recipes/react-recipes-search-page-loading.png]
 
-Then all the dishes that match the search string.
+Then all the dishes that match the search string are displayed.
 
 image::{rr-img}/react-recipes-search-page-content.png[Search page content, link=assets/images/react-recipes/react-recipes-search-page-content.png]
 
-and get multiple dishes that matches it
+If a user clicks on _Go to recipe_ a detail view, which displays ingredients and other data, is openend.
+
 image::{rr-img}/react-recipes-details-page.png[Details, link=assets/images/react-recipes/react-recipes-details-page.png]
 
 == Mobile
 
 :rrm-img: assets/images/react-recipes-mobile
 
-image::{rrm-img}/react-recipes-main-page.png[Main page, link=assets/images/react-recipes/react-recipes-main-page.png]
+The first picture shows a landing page.
 
-image::{rrm-img}/react-recipes-main-page-footer.png[Main page footer, link=assets/images/react-recipes/react-recipes-main-page-footer.png]
+image::{rrm-img}/react-recipes-main-page-mobile.png[Main page, link=assets/images/react-recipes/react-recipes-main-page-mobile.png]
 
+If the user clicks on the top-right button it displays two options: _Home_ and _Search_.
 
-image::{rrm-img}/react-recipes-search-page-empty.png[Search page empty, link=assets/images/react-recipes/react-recipes-search-page-empty.png]
+_Search_ redirects to a search page. In this page, it is possible to introduce a query (name of a dish).
 
-image::{rrm-img}/react-recipes-search-page-loading.png[Search page loading, link=assets/images/react-recipes/react-recipes-search-page-loading.png]
+image::{rrm-img}/react-recipes-search-page-empty-mobile.png[Search page empty, link=assets/images/react-recipes/react-recipes-search-page-empty-mobile.png]
 
-image::{rrm-img}/react-recipes-search-page-content.png[Search page content, link=assets/images/react-recipes/react-recipes-search-page-content.png]
+While a query is checked, a spinner is displayed.
 
-image::{rrm-img}/react-recipes-details-page.png[Details, link=assets/images/react-recipes/react-recipes-details-page.png]
+image::{rrm-img}/react-recipes-search-page-loading-mobile.png[Search page loading, link=assets/images/react-recipes/react-recipes-search-page-loading-mobile.png]
+
+Then all the dishes that match the search string are displayed.
+
+image::{rrm-img}/react-recipes-search-page-content-mobile.png[Search page content, link=assets/images/react-recipes/react-recipes-search-page-content-mobile.png]
+
+If a user clicks on _Go to recipe_ a detail view, which displays ingredients and other data, is openend.
+
+image::{rrm-img}/react-recipes-details-page-mobile.png[Details, link=assets/images/react-recipes/react-recipes-details-page-mobile.png]

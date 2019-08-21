@@ -1,0 +1,6 @@
+
+= React recipes
+
+== Desktop view
+
+== Mobile view
